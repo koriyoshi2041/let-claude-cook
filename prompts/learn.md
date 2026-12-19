@@ -4,7 +4,7 @@
 
 Manage long projects, test instructions, and turn successful runs into skills.
 
-[25 Hand off a long project](#p25)  ·  [26 Make a correction last](#p26)  ·  [27 Audit stale instructions after an upgrade](#p27)  ·  [28 Run a fair prompt comparison](#p28)  ·  [29 Distill a successful session](#p29)  ·  [30 Optimize from failure traces](#p30)
+[25 Hand off a long project](#p25)  ·  [26 Make a correction last](#p26)  ·  [27 Audit stale instructions after an upgrade](#p27)  ·  [28 Run a fair prompt comparison](#p28)  ·  [29 Distill a successful session](#p29)  ·  [30 Optimize from failure traces](#p30)  ·  [31 Rethink a finished paper](#p31)
 
 <a id="p25"></a>
 
@@ -93,6 +93,26 @@ For each failure, pair the score with the observable trace and propose one targe
 Run it on the same development cases and retain useful changes only after checking their combined behavior.
 Test once on reserved cases.
 Report quality, cost, regressions, and how to restore the baseline.
+```
+
+<a id="p31"></a>
+
+## 31 · Rethink a finished paper
+
+A finished paper may still need a rethink, while an old note may describe a draft that has since changed. For example, a request to make one result the whole story may already have been addressed by a later version that explains how the evidence fits together.
+
+```text
+I want to rethink this paper because [concern].
+Find the current manuscript, the record that says which draft is active, relevant results, and earlier decisions.
+If the active version or its evidence records are unclear, say what is missing; do not infer status from filenames or dates.
+State the paper's current question and connect its main claims to the evidence and reading order.
+Point to the first claim or transition where a reader cannot see how the evidence supports it, or a result that does not answer the question.
+Check whether the active draft, a later decision, or an existing analysis already resolves that problem.
+Recommend the smallest supported change: wording, argument or figure order, research question, or further evidence.
+If you find no concrete mismatch, say what the paper establishes and what remains for the author to decide.
+Only suggest new evidence if an unresolved alternative could change the conclusion; name the smallest comparison and what each outcome would change.
+Check old revision notes against the active draft before following them. Do not demand a full rewrite or new experiment just because another story sounds stronger.
+Separate evidence from author preference and remaining questions.
 ```
 
 ---
